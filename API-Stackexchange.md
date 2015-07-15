@@ -2,9 +2,10 @@ Para la conexion con la API
 
 Repo de la gema: https://github.com/raysrashmi/ruby-stackoverflow
 
-1._Instalamos la gem stackoverflow
-2._Creamos una cuenta en www.stackapps.com
-3._Generamos el access_token, fue necesario ingresar los siguientes campos a la URL
+-Instalamos la gem stackoverflow
+-Creamos una cuenta en www.stackapps.com
+-Generamos el access_token, fue necesario ingresar los siguientes campos a la URL
+
 -client_id=5201 
 -redirect_uri=https://stackexchange.com/oauth/login_success
 -scope=read_inbox
