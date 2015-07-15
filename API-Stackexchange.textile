@@ -1,4 +1,4 @@
-Para la conexion con la API
+###Conexion con la API
 
 Repo de la gema: https://github.com/raysrashmi/ruby-stackoverflow
 
@@ -23,7 +23,7 @@ client_id=5201&redirect_uri=https://stackexchange.com/oauth/login_success&scope=
 
 Al enviar la URL anterior, se obtiene en la misma URL las variable access_token y expires.
 
-NOTA:
+###NOTA:
 ***Para obtener el access_token fue necesario agregar el campo key en la URL (Esta info no viene en la documentacion oficial)
 
 Una vez instalada la gema y haber obtenido el access_token. Corremos el siguiente comando en la terminal.
