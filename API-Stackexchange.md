@@ -1,5 +1,5 @@
-###API's Stackexchange conection
+###API Stackexchange connection
 
-We downloaded the ruby-stackoverflow gem at
+Install the gem ruby-stackoverflow
 
 https://github.com/raysrashmi/ruby-stackoverflow
