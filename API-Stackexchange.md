@@ -28,13 +28,15 @@ Fue necesario ingresar una variable extra: key.
 Estas fueron las variables que ingresamos en nuestra URL.
 
 client_id=****
+
 redirect_uri=https://stackexchange.com/oauth/login_success
+
 scope=read_inbox (mas explicacion en la documentacion)
+
 key (En la documentacion no especifica que agregemos esta variable, pero fue necesaria; el valor de key es igual al campo key de la aplicacion, tambien funciona con el valor del campo client_secret)
 
 Ejemplo:
-URL: https://stackexchange.com/oauth/dialog
-client_id=*******&redirect_uri=https://stackexchange.com/oauth/login_success&scope=read_inbox&key=*********
+https://stackexchange.com/oauth/dialog?client_id=****&redirect_uri=https://stackexchange.com/oauth/login_success&scope=read_inbox&key=*********
 
 Al enviar la URL anterior, se obtiene en la misma URL las variable access_token y expires.
 
