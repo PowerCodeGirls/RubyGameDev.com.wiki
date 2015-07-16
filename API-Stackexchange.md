@@ -3,9 +3,9 @@
 Para hacer la conexion con Stackexchange utilizamos una gema llamada 'ruby-stackoverflow'
 Link del Repo de la gema: https://github.com/raysrashmi/ruby-stackoverflow.
 
-A continuacion se indica paso a paso como se hizo la conexion.
+_A continuacion se indica paso a paso como se hizo la conexion._
 
-1._Instalar la gema 'ruby-stackoverflow'
+**1._Instalar la gema 'ruby-stackoverflow'**
 
 Añadir la siguiente linea en el Gemfile de la aplicacion.
 gem 'ruby-stackoverflow'
@@ -16,10 +16,10 @@ $ bundle
 O puedes instalarlo tu mismo
 $ gem install ruby-stackoverflow
 
-2._ Logearse en www.stackapps.com
+**2._ Logearse en www.stackapps.com**
 
-3._Registrar una aplicacion en www.stackapps.com
-4._Autentificar la aplicacion para obtener el access_token que nos pide la gema.
+**3._Registrar una aplicacion en www.stackapps.com**
+**4._Autentificar la aplicacion para obtener el access_token que nos pide la gema.**
 Link autentificacion: https://api.stackexchange.com/docs/authentication
 
 We used The implicit OAuth 2.0 flow 
@@ -40,6 +40,6 @@ https://stackexchange.com/oauth/dialog?client_id=****&redirect_uri=https://stack
 
 Al enviar la URL anterior, se obtiene en la misma URL las variable access_token y expires.
 
-5._Una vez instalada la gema y haber obtenido el access_token. Corremos el siguiente comando en la terminal.
+**5._Una vez instalada la gema y haber obtenido el access_token. Corremos el siguiente comando en la terminal**.
 
 $ rails generate ruby_stackoverflow --client_key=<key> --access_token=<access token>
