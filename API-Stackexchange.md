@@ -1,6 +1,7 @@
 ###Conexion con la API
 
 Para hacer la conexion con Stackexchange utilizamos una gema llamada 'ruby-stackoverflow'
+
 Link del Repo de la gema: https://github.com/raysrashmi/ruby-stackoverflow.
 
 _A continuacion se indica paso a paso como se hizo la conexion._
@@ -8,18 +9,22 @@ _A continuacion se indica paso a paso como se hizo la conexion._
 **1._Instalar la gema 'ruby-stackoverflow'**
 
 Añadir la siguiente linea en el Gemfile de la aplicacion.
+
 gem 'ruby-stackoverflow'
 
 Ejecutar el siguiente comando.
+
 $ bundle
 
 O puedes instalarlo tu mismo
+
 $ gem install ruby-stackoverflow
 
 **2._ Logearse en www.stackapps.com**
 
 **3._Registrar una aplicacion en www.stackapps.com**
 **4._Autentificar la aplicacion para obtener el access_token que nos pide la gema.**
+
 Link autentificacion: https://api.stackexchange.com/docs/authentication
 
 We used The implicit OAuth 2.0 flow 
