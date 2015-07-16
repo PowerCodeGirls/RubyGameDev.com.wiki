@@ -23,6 +23,7 @@ $ gem install ruby-stackoverflow
 **2._ Logearse en www.stackapps.com**
 
 **3._Registrar una aplicacion en www.stackapps.com**
+
 **4._Autentificar la aplicacion para obtener el access_token que nos pide la gema.**
 
 Link autentificacion: https://api.stackexchange.com/docs/authentication
