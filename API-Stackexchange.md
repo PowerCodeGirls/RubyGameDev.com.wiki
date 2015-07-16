@@ -34,7 +34,7 @@ Estas fueron las variables que ingresamos en nuestra URL.
 
 Ejemplo:
 URL: https://stackexchange.com/oauth/dialog
-client_id=****&redirect_uri=https://stackexchange.com/oauth/login_success&scope=read_inbox&key=*********
+client_id=*******&redirect_uri=https://stackexchange.com/oauth/login_success&scope=read_inbox&key=*********
 
 Al enviar la URL anterior, se obtiene en la misma URL las variable access_token y expires.
 
