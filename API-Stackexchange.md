@@ -48,4 +48,4 @@ Al enviar la URL anterior, se obtiene en la misma URL las variable access_token 
 
 **5._Una vez instalada la gema y haber obtenido el access_token. Corremos el siguiente comando en la terminal**.
 
-$ rails generate ruby_stackoverflow --client_key=<key> --access_token=<access token>
+$ rails generate ruby_stackoverflow --client_key='ke' --access_token='access token'
